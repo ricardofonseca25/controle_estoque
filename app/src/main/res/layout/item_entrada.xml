@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:paddingVertical="8dp"
+    android:gravity="center_vertical">
+
+    <!-- Seleção de Material -->
+    <Spinner
+        android:id="@+id/spinnerMaterial"
+        android:layout_width="0dp"
+        android:layout_weight="2"
+        android:layout_height="wrap_content"
+        android:spinnerMode="dropdown"/>
+
+    <!-- Quantidade -->
+    <EditText
+        android:id="@+id/etQuantidadeEntrada"
+        android:layout_width="0dp"
+        android:layout_weight="1"
+        android:layout_height="wrap_content"
+        android:inputType="number"
+        android:hint="Qtd"
+        android:gravity="center"/>
+
+    <!-- Botão remover item -->
+    <ImageButton
+        android:id="@+id/btnRemoverItem"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:src="@android:drawable/ic_delete"
+        android:contentDescription="Remover item"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:padding="8dp"/>
+</LinearLayout>
